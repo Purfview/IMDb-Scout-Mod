@@ -3044,7 +3044,7 @@ var private_sites = [
       'both': true},
   {   'name': 'HDTurk',
       'icon': 'data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACAAAAAgBAMAAACBVGfHAAAAMFBMVEUAAAABAQEVFRWrq6soKCiZmZmJiYmUlJQ4ODhLS0tkZGSioqJ1dXXHx8e3t7fb29vIHH2GAAAAAXRSTlMAQObYZgAAAUxJREFUKM9iwAKMEcAAxGc2RhVhNl/RAQYuQNC1GSiQ6aQEByqTgQKLBJGAmwEDtyKygMQGBnZFQRdFQRFHIY8WoJTIBgY2RaGZjoKaiyTXnJqhKChkABQQCZ4oqPpF9///f4sQAupfdF925t5RhAuoXdHdojT9qiOyQJCgpN1CoAC7oogdSECvSFDo3EGhDSAB2xMdU8ECi6EC9uZpdSABwdmHoAKA/f9794lykqDg1ENCAUABifdVq06jCLxdpOT2RBsksBAsIGI7UVDHRDVJUOgoVMAOKLBF/ZCgZFojRGDzREGtILVDQl4xjhCBaqBAklqG5+kMQaAA0OnpjYJaRWphaVlNgmAVQmuA4XFIJy1thSJIgFVRUElQUEhRyMVJEBxizI3IYaoFDOQlSHyhNgMGZkukYBdZDYxK662hEFBeXl69AT1uGTABAAiHepyDPnKAAAAAAElFTkSuQmCC',
-      'searchUrl': 'https://hdturk.club/browse.php?do=search&keywords=%tt%&search_type=t_genre&category=0&include_dead_torrents=yes',
+      'searchUrl': 'https://hdturk.club/torrents?cats=all&keywords=%tt%&search_type=t_genre',
       'loggedOutRegex': /Cloudflare|Ray ID|Lütfen Giriş yapınız/,
       'matchRegex': /dl.png/,
       'positiveMatch': true,
