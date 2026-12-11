@@ -1549,7 +1549,7 @@
           Renamed: SceneNZBs to Treasure-Maps
 
 27.0.0  - Auto-search works again on sites protected by Cloudflare challenge. [you must still pass the challenge by visiting the site]
-          Note: Currently, partitioned cookies are supported only by Tampermonkey >=5.2.0.
+          Note: Currently, partitioned cookies are supported only by Tampermonkey >=5.2.0. [edit: Violentmonkey >=v2.50.4]
 
 27.1.0  - Partitioned cookies support for "_Check URLs"
           Added: Sous-titre (FR), DupeFR, NGP, m2v.ru, crowdNFO, Tr4ker, MoviesMod
