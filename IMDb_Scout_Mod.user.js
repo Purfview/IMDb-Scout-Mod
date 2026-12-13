@@ -10738,8 +10738,8 @@ async function getRotten(rott_url, rott_rotten, rott_certified, rott_fresh, rott
       if ($(result).find('#media-scorecard-json').length) {
         const scoreTxt = $(result).find('#media-scorecard-json').text();
         const scoreJsn = JSON.parse(scoreTxt);
-        const x = scoreJsn.audienceScore.score;
-        const y = scoreJsn.criticsScore.score;
+        const x = scoreJsn.audienceScore.score ?? parseInt(scoreJsn.audienceScore.scorePercent, 10);
+        const y = scoreJsn.criticsScore.score ?? parseInt(scoreJsn.criticsScore.scorePercent, 10);
 
         if (scoreJsn.criticsScore.certified == true) {
           rott_state = "certified";
