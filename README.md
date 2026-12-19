@@ -64,6 +64,7 @@ Inside the script, there is a list of dictionaries that contains of all the site
   - `mPOST`: HTTP request by POST method. For the sites that doesn't support GET.
   - `ignore404` (optional): Ignores all 4** HTTP errors.
   - `ignoreEmpty` (optional): Use it if an empty response means that no results found, otherwise by default it means 'logged_out'.
+  - `api` (optional): Structured API search descriptor (e.g. `{'type': 'ant', 'key': 'ant_apikey'}`). Uses `searchUrl` as the API search URL (with `%api_key%` substituted at request time when a provider puts the key in the URL), `goToUrl` for the clickable user navigation link, and `API_PROVIDERS[api.type]` for auth/body/parsing. Credential inputs appear directly underneath each enabled site in Settings (with the site icon on each input, shared across normal/request/variant entries per tracker) and remain hidden while unchecked; saved API keys and passkeys are masked in the Settings UI (`type="password"`), while underlying userscript-manager storage (`GM_setValue` via `GM_config`) still stores the raw values needed for API requests. Seeding indicators (`seeding` / cyan border) are only reported when a tracker's search API returns per-user seeding state; ANT's parser checks `item.youSeed` if present, but in practice `youSeed` is only evidenced on ANT's `t=adoption` endpoint rather than `t=search` IMDb searches, so ANT and the other API-migrated providers (UNIT3D, BHD/BHD-Req, BTN, HDb, NBL, PTP, etc.) report `found` on standard search API responses.
       
     
 **Parameters you can use inside the URL:**
