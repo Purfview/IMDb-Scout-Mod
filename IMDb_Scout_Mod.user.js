@@ -7600,10 +7600,32 @@ async function maybeAddLink(elem, site, scout_tick) {
     return;
   }
 
-  // Request POST header
-  let reqPOSTHeader = {'Content-Type': 'application/x-www-form-urlencoded; charset=UTF-8'};
-  if (site['name'] == "TEST") {
-    reqPOSTHeader['Host'] = 'TEST.TEST';
+  // Request header
+  const urlH = new URL(search_url);
+
+  const reqHeader = {
+      "Host": urlH.host,
+      "Origin": urlH.origin,
+      "Referer": urlH.origin + "/"
+  };
+
+  if (site.goToUrl) {
+      const urlHgo = new URL(site.goToUrl);
+      reqHeader.Origin = urlHgo.origin;
+      reqHeader.Referer = urlHgo.origin  + "/";
+  }
+
+  // Request header tweaks
+  if (site['name'] == "Milkie") {
+    reqHeader.Authorization = GM_config.get("milkie_authToken");
+  } else if (site['name'] == "TNT") {
+    reqHeader.Authorization = GM_config.get("tnt_authToken");
+  } else if (site['name'].includes("Voidtools-")) {
+      if (GM_config.get("void_username") !== "") {
+        reqHeader.Authorization = "Basic " + btoa(GM_config.get("void_username") + ":" + GM_config.get("void_password"));
+      }
+  } else if (site['name'] == "Videothek") {
+    reqHeader.Authorization = GM_config.get("videothek_authToken");
   }
 
   // Check for results with POST method.
@@ -7614,7 +7636,7 @@ async function maybeAddLink(elem, site, scout_tick) {
       url: search_url,
       cookiePartition: { topLevelSite: search_url },
       data: site.mPOST,
-      headers: reqPOSTHeader,
+      headers: reqHeader,
       onload: function(response) {
         if (GM_config.get('debug_sites')) {
           const name = (site['TV']) ? site['name'] + ' (TV)' : site['name'];
@@ -7660,31 +7682,6 @@ async function maybeAddLink(elem, site, scout_tick) {
       }
     });
     return;
-  }
-  // Request header tweaks
-  let reqHeader = {};
-  if (site['name'] == "Milkie") {
-    reqHeader = {
-      "Host": "milkie.cc",
-      "Authorization": GM_config.get("milkie_authToken")
-    };
-  } else if (site['name'] == "TNT") {
-    reqHeader = {
-      "Host": "tntracker.org",
-      "Authorization": GM_config.get("tnt_authToken")
-    };
-  } else if (site['name'].includes("Voidtools-")) {
-    if (GM_config.get("void_username") !== "") {
-      reqHeader = {
-        "Authorization": "Basic " + btoa(GM_config.get("void_username") + ":" + GM_config.get("void_password")),
-      };
-    }
-  } else if (site['name'] == "Videothek") {
-    reqHeader = {
-      "Host": "videothek.io",
-      "Referer": "https://videothek.io",
-      "Authorization": GM_config.get("videothek_authToken")
-    };
   }
 
   // Check for results with GET method.
