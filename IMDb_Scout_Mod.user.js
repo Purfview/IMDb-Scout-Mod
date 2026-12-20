@@ -5883,7 +5883,7 @@ var streaming_sites = [
   {   'name': 'Filmai (LT)',
       'icon': 'data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAMgAAADIBAMAAABfdrOtAAAAGFBMVEUAAAA/Pz9nZ2eHh4ejo6OwsLDU1NT///+O1Cw1AAAAgklEQVR4nO3ZwQmAMBBFwRRhAd68WoJgWtEStH0rWAhskCjzCvhzXdhSJEmSJEnSC021qT2FLHdTFwQCgUAgEMgQyBl09ERSWxAIBAKBQCAQyIeR4N5euyJBGwQCgUAgEMgYSPCVnbsiuTEIBAKBQCAQCAQCgUAgEAgEIkmSJEn6cw8ugFUVBMyGSQAAAABJRU5ErkJggg==',
       'searchUrl': 'https://filmai.in/?story=%tt%&subaction=search&do=search',
-      'loggedOutRegex': /Cloudflare|Ray ID/,
+      'loggedOutRegex': /Cloudflare|Ray ID|Registracija/,
       'matchRegex': /Naujienų nerasta/,
       'inThirdSearchBar': true,
       'both': true},
