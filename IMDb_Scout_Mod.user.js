@@ -5921,7 +5921,7 @@ var streaming_sites = [
       'icon': 'data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABAAAAAQAgMAAABinRfyAAAADFBMVEUAAAAJR2KbtsHN2t90IGJhAAAAAXRSTlMAQObYZgAAADRJREFUCNdjCAUCZGJpFojYCSSWPQUSq6cCifUgYtVVkMRSB5AsA5BIARKhASDCAUQwQAgAJK8YHJEJIrAAAAAASUVORK5CYII=',
       'searchUrl': 'https://kinox.to/Search.html?q=%search_string%',
       'loggedOutRegex': /Cloudflare|Ray ID/,
-      'matchRegex': /Format red/,
+      'matchRegex': /\/Stream\//,
       'positiveMatch': true,
       'inThirdSearchBar': true,
       'both': true},
