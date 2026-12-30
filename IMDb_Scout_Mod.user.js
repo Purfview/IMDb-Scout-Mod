@@ -1905,19 +1905,6 @@ var public_sites = [
       'searchUrl': 'https://eztvx.to/search/%search_string%',
       'matchRegex': /No torrents found!/,
       'TV': true},
-  {   'name': 'GloTor',
-      'icon': 'data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAMAAABEpIrGAAAAgVBMVEW7iES7iER/fwC7iET///+8ikf+/fzr28fy6Nv7+PT17eLhy63SsIPRrn/MpnPLpG/Dllq9i0r59O738uravZjXuZLInmfBkVO/jk38+vfw5dfu4dDs3szo18Dn1b3m07rcwp7l0bbfyKjdxKPUtInNp3XGm2L17uXv49PjzbHFmmAWc7RYAAAAA3RSTlPmfAI6nT8aAAABCklEQVQ4y52T2W6DMBBFTbjYZgsGwpKwpUmTLv//gR0T1NYQB4n7YsnngIYZhu0c5lrDnB1z3JdxGHstEF/JNmHfS5HYheQTlA+bUL9B51hYhCTXuI1qSw0HTliUtiK9gXAWW78iFcSb6uF6SyFtiQ8ewbjP4X8vhI54qLsQQOcwF84TLzjGnGdCSfcdnbGGfrB4gycBmVIhGTXpUr0DkSnQja90ATiGSh9ITCGYHlHx2MMIuBlCAgj3X8S8hiv4/Q8rPbDeEASa335HLQflZAgNtWDM/ZIRXAoCsnLr/VViih/EhkBt5BmfWFeU6XyaVY5H8q+b93TcKpTBaSjKzb/99tViq8u7uv4/rJwU3R6VapwAAAAASUVORK5CYII=',
-      'searchUrl': 'https://glodls.to/search_results.php?search=%search_string%+%year%&cat=1&incldead=1&inclexternal=0',
-      'loggedOutRegex': /Cloudflare|Ray ID/,
-      'rateLimit': 8000,
-      'matchRegex': /Nothing Found/},
-  {   'name': 'GloTor',
-      'icon': 'data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAMAAABEpIrGAAAAgVBMVEW7iES7iER/fwC7iET///+8ikf+/fzr28fy6Nv7+PT17eLhy63SsIPRrn/MpnPLpG/Dllq9i0r59O738uravZjXuZLInmfBkVO/jk38+vfw5dfu4dDs3szo18Dn1b3m07rcwp7l0bbfyKjdxKPUtInNp3XGm2L17uXv49PjzbHFmmAWc7RYAAAAA3RSTlPmfAI6nT8aAAABCklEQVQ4y52T2W6DMBBFTbjYZgsGwpKwpUmTLv//gR0T1NYQB4n7YsnngIYZhu0c5lrDnB1z3JdxGHstEF/JNmHfS5HYheQTlA+bUL9B51hYhCTXuI1qSw0HTliUtiK9gXAWW78iFcSb6uF6SyFtiQ8ewbjP4X8vhI54qLsQQOcwF84TLzjGnGdCSfcdnbGGfrB4gycBmVIhGTXpUr0DkSnQja90ATiGSh9ITCGYHlHx2MMIuBlCAgj3X8S8hiv4/Q8rPbDeEASa335HLQflZAgNtWDM/ZIRXAoCsnLr/VViih/EhkBt5BmfWFeU6XyaVY5H8q+b93TcKpTBaSjKzb/99tViq8u7uv4/rJwU3R6VapwAAAAASUVORK5CYII=',
-      'searchUrl': 'https://glodls.to/search_results.php?search=%search_string%&cat=41&incldead=1&inclexternal=0',
-      'loggedOutRegex': /Cloudflare|Ray ID/,
-      'rateLimit': 8000,
-      'matchRegex': /Nothing Found/,
-      'TV': true},
   {   'name': 'HD4fun',
       'icon': 'data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACAAAAAgBAMAAACBVGfHAAAAGFBMVEUjIyMyMjNCQkNRUVGfn59oaGjS0tIdHR1TmeddAAAAmUlEQVQoz9WO0Q3CMAxEQ7pAYy+Q2IF+xy4s0HYBpGwQMgDsL+FWgh16lizf00lndyoFE6QQxr8Hqipk6PCXEOjaF1Uj4+GBNfdXtdCBBlHhubUqrKpcHGKhkrdWUbGEZ3IICeW29AZ3LJHCDnx5rH0DHqK3IhjiZZrXdfnIO/rJEnt/rnlDiXYn5xOrso0QC0H8vZ725U6lLyCaGbl/gBoIAAAAAElFTkSuQmCC',
       'searchUrl': 'https://hd4fun.com/?s=%tt%',
@@ -8587,7 +8574,6 @@ async function activate_CheckURLs(button, completed_icon) {
       deduped_hosts = deduped_hosts.filter(function (e) {return e !== 'http://voidtools.replacement';});
       deduped_hosts = deduped_hosts.filter(function (e) {return e !== 'http://zmk.pw';});
       deduped_hosts = deduped_hosts.filter(function (e) {return e !== 'stremio://search';});
-      deduped_hosts = deduped_hosts.filter(function (e) {return e !== 'https://glodls.to';});  // GloTor
       deduped_hosts = deduped_hosts.filter(function (e) {return e !== 'https://eztvx.to';});
       deduped_hosts = deduped_hosts.filter(function (e) {return e !== 'https://w-o-t.pro';});
       deduped_hosts = deduped_hosts.filter(function (e) {return e !== 'https://filmboards.com';});
