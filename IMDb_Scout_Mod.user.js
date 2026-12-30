@@ -7595,13 +7595,13 @@ async function maybeAddLink(elem, site, scout_tick) {
 
   const reqHeader = {
       "Host": urlH.host,
-      "Origin": urlH.origin,
+      // "Origin": urlH.origin,
       "Referer": urlH.origin + "/"
   };
 
   if (site.goToUrl) {
       const urlHgo = new URL(site.goToUrl);
-      reqHeader.Origin = urlHgo.origin;
+      // reqHeader.Origin = urlHgo.origin;
       reqHeader.Referer = urlHgo.origin  + "/";
   }
 
