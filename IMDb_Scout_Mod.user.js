@@ -8553,7 +8553,7 @@ async function activate_CheckURLs(button, completed_icon) {
   // Extract the base URLs from 'searchUrl':
   let all_hosts = [];
   for (let index = 0; index < all.length; index++) {
-      const a = all[index].searchUrl
+      const a = all[index].goToUrl ?? all[index].searchUrl;
       const b = new URL(a)
       const c = b.protocol +"//"+ b.hostname
       all_hosts.push(c)
@@ -8566,6 +8566,7 @@ async function activate_CheckURLs(button, completed_icon) {
       deduped_hosts = deduped_hosts.filter(function (e) {return e !== 'https://dognzb.cr';});
       deduped_hosts = deduped_hosts.filter(function (e) {return e !== 'https://hd-only.org';});
       deduped_hosts = deduped_hosts.filter(function (e) {return e !== 'http://voidtools.replacement';});
+      deduped_hosts = deduped_hosts.filter(function (e) {return e !== 'es://';});                          // voidtools
       deduped_hosts = deduped_hosts.filter(function (e) {return e !== 'http://zmk.pw';});
       deduped_hosts = deduped_hosts.filter(function (e) {return e !== 'stremio://search';});
       deduped_hosts = deduped_hosts.filter(function (e) {return e !== 'https://eztvx.to';});
@@ -8577,6 +8578,7 @@ async function activate_CheckURLs(button, completed_icon) {
       deduped_hosts = deduped_hosts.filter(function (e) {return e !== 'https://www.amazon.de';});
       deduped_hosts = deduped_hosts.filter(function (e) {return e !== 'https://cinefiles.bampfa.berkeley.edu';});
       deduped_hosts = deduped_hosts.filter(function (e) {return e !== 'https://dl4all.org';});
+      deduped_hosts = deduped_hosts.filter(function (e) {return e !== 'https://bluebird-hd.org';});
 
   const interval = 100;
   const timeout = 45000;
