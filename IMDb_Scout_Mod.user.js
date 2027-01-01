@@ -65,7 +65,7 @@
 
 1.60    -    Added style elements and shading to display on imdb
 
-1.62    -    Fixed bug:SCC-ARC not removing when uncheckedvar icon_sites_main
+1.62    -    Fixed bug:SCC-ARC not removing when unchecked
         -    Alphabetized list
 
 1.70    -    Cleaned up code
